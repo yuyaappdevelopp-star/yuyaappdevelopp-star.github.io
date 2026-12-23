@@ -3,11 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>動画を容量順に整理・削除</title>
+  <title>主なアプリ</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #12161d; color: #f0f4f8; line-height: 1.55; }
+    main { width: min(100%, 56rem); margin: 0 auto; padding: clamp(1rem, 4vw, 2.5rem); }
+    h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.25; }
+    p { margin: .55rem 0 0; color: #bec9d7; }
+    section { margin-top: 1.65rem; }
+    h2 { margin: 0 0 .45rem; font-size: 1.05rem; }
+    ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+         gap: .45rem; margin: 0; padding: 0; list-style: none; }
+    li { min-width: 0; }
+    a { display: flex; flex-direction: column; justify-content: center; min-height: 44px;
+        height: 100%; padding: .6rem .8rem; border: 1px solid #4b586a; border-radius: .5rem;
+        color: #e3f1ff; background: #202936; text-underline-offset: .16em; overflow-wrap: anywhere; }
+    a:hover { border-color: #a9d3ff; }
+    a:focus-visible { outline: 3px solid #91dbff; outline-offset: 2px; }
+    small { display: block; color: #bec9d7; }
+  </style>
 </head>
 <body>
-  <h1>動画を容量順に整理・削除</h1>
-  <p>Video Size Cleaner</p>
-  <p><a href="https://apps.apple.com/app/id6788183253">App Store</a></p>
+  <main>
+    <h1>主なアプリ</h1>
+    <p>お探しのアプリを選ぶと、App Storeの商品ページが開きます。</p>
+    <section aria-labelledby="category-1">
+      <h2 id="category-1">撮影・動画</h2>
+      <ul role="list">
+        <li><a href="https://apps.apple.com/jp/app/id6759892102">カンペカメラ</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6794255235">動画の音量を上げる</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6808730213">動画をスローにする</a></li>
+        <li><a href="https://apps.apple.com/app/id6788183253">動画 容量小さく<small lang="en">Video Size Cleaner</small><small>動画を容量順に整理・削除</small><small lang="en">App Store</small></a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="category-2">
+      <h2 id="category-2">写真・画像</h2>
+      <ul role="list">
+        <li><a href="https://apps.apple.com/jp/app/id6761390283">平成カメラ</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6802499357">写真クリーナー：サイズ順に削除</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6808932947">写真の背景を消す</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6804013763">スクショ連結</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6805857978">画像を300dpiに変換</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6796101077">写真を指定サイズで印刷</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="category-3">
+      <h2 id="category-3">日常ツール・ゲーム</h2>
+      <ul role="list">
+        <li><a href="https://apps.apple.com/jp/app/id6784350504">爆音アラーム</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6778908874">Floatimer</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6796014288">希釈計算アプリ：倍率・濃度</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6787775244">逆再生ゲーム</a></li>
+      </ul>
+    </section>
+    <footer>
+      <p><a href="https://apps.apple.com/jp/developer/yuya-takamoto/id1881459297">ほかのアプリをApp Storeで見る</a></p>
+    </footer>
+  </main>
 </body>
 </html>
