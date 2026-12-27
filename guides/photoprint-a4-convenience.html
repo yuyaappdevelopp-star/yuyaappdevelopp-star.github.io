@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A4の写真を指定サイズで印刷する際のPDFと用紙の選択、ネットワークプリントの原寸設定、印刷後の寸法確認について紹介します。">
+  <title>A4の写真をコンビニで指定サイズに印刷する前に｜写真を指定サイズで印刷</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #12161d; color: #f0f4f8; line-height: 1.7; }
+    main { width: min(100%, 56rem); margin: 0 auto; padding: clamp(1rem, 4vw, 2.5rem); }
+    article { width: min(100%, 43rem); margin: 0 auto; }
+    nav { margin-bottom: clamp(1.25rem, 4vw, 2rem); }
+    a { color: #e3f1ff; text-underline-offset: .16em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #91dbff; outline-offset: 2px; }
+    .back { display: inline-flex; align-items: center; min-height: 44px; color: #91dbff; font-size: .92rem; }
+    .kicker { margin: 0 0 .65rem; color: #91dbff; font-weight: 600; font-size: .9rem; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 4.1vw, 2.25rem); line-height: 1.35; overflow-wrap: anywhere; }
+    p { margin: .65rem 0 0; color: #bec9d7; }
+    .intro { margin-top: 1rem; color: #e3eaf3; font-size: 1.04rem; }
+    aside { margin: 1.55rem 0; padding: 1rem; background: #202936; border: 1px solid #4b586a; border-left: 3px solid #91dbff; border-radius: .5rem; }
+    aside h2 { color: #f0f4f8; font-size: 1rem; margin: 0; }
+    aside p { font-size: .95rem; }
+    section { margin-top: 1.6rem; padding-bottom: 1.5rem; border-bottom: 1px solid #384351; }
+    h2 { margin: 0; font-size: clamp(1.1rem, 3vw, 1.25rem); line-height: 1.45; }
+    .step { color: #91dbff; margin-right: .3em; font-variant-numeric: tabular-nums; }
+    footer { margin: 1.6rem 0 1rem; }
+    .cta { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: .85rem 1rem; border: 1px solid #4b586a; border-radius: .5rem; background: #202936; font-weight: 600; text-align: center; }
+    .cta:hover { border-color: #a9d3ff; }
+    .fineprint { margin-top: 1.35rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <nav aria-label="サイト内の移動">
+        <a class="back" href="../index.html">← 主なアプリに戻る</a>
+      </nav>
+      <header>
+        <p class="kicker">写真を指定サイズで印刷｜印刷のヒント</p>
+        <h1>A4の写真をコンビニで指定サイズに印刷する前に</h1>
+        <p class="intro">写真の大きさを揃えたいときは、「写真を指定サイズで印刷」で幅・高さ・枚数を入力し、A4のPDFを作成します。</p>
+      </header>
+      <section aria-labelledby="step-1">
+        <h2 id="step-1"><span class="step">1.</span>A4の文書を印刷する</h2>
+        <p>コンビニの印刷サービスで文書（PDF）とA4を選びます。</p>
+      </section>
+      <section aria-labelledby="step-2">
+        <h2 id="step-2"><span class="step">2.</span>原寸を選ぶ</h2>
+        <p>シャープのネットワークプリントでは、PDFを登録するときの「原寸／フィット」で原寸を選択できます。用紙に合わせて拡大・縮小しない設定を確認してください。シャープ対応店舗向けの例です。画面表示や設定手順はサービスによって異なります。</p>
+      </section>
+      <section aria-labelledby="step-3">
+        <h2 id="step-3"><span class="step">3.</span>印刷後に実寸を測る</h2>
+        <p>まず1枚印刷して、定規で写真の幅・高さを測ります。余白やプリンターの設定で寸法が変わることがあります。実際に使う用紙と設定で確認してください。</p>
+      </section>
+      <aside aria-labelledby="idphoto">
+        <h2 id="idphoto">L判の証明写真を作りたい場合</h2>
+        <p>証明写真4枚のL判JPEGを作りたい場合は、<a href="../apps/com-groocon-idphoto/support.html">証明写真 コンビニ印刷の案内</a>をご覧ください。A4 PDFとは用紙や印刷メニューが異なります。</p>
+      </aside>
+      <footer>
+        <a class="cta" href="https://apps.apple.com/jp/app/id6796101077">写真を指定サイズで印刷のApp Storeページ</a>
+        <p class="fineprint">本アプリは印刷用データを作成するもので、印刷サービスの利用や注文、料金は利用者が別途確認する必要があります。ネットプリントへ登録する写真やPDFは、外部サービスの提供者へ送信されます。必要なファイルだけ登録し、料金・保存期間・削除方法などのデータ取扱いは各サービスの最新案内をご確認ください。印刷後の実寸や提出先の受理を保証するものではありません。</p>
+        <p>公式の印刷サービス案内：</p>
+        <ul>
+          <li><a href="https://jp.sharp/multicopy/nps/sp/manual/index_i.html">シャープ公式 iPhone向けネットワークプリント操作案内</a></li>
+          <li><a href="https://www.sej.co.jp/services/multicopy/print.html">セブン-イレブン公式プリントサービス</a></li>
+        </ul>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
